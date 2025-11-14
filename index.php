@@ -6,7 +6,7 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>hello world</h1>
+    <h1>Nouveau titre</h1>
     <p>This is a test project.</p>
     
 </body>
